@@ -71,7 +71,7 @@ def voicevox_api_runner(input, voice):
     return post(
         f"{config['VOICEVOX']['API']}/synthesis",
         params={"speaker": voice},
-        data=dumps(query.json()),
+        json=query.json(),
     )
 
 
